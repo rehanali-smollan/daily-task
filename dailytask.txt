@@ -14,3 +14,19 @@ Jira Ticket       Status       Actual Time
 
 Total: 9 hours
 Completed Tickets: 3
+
+
+
+Daily Work Log – 3 December 2026
+
+SMARTDEV-1616 – Investigating and reproducing the issue where ticket-related questions are synced without clicking the Save button. – 2 hours
+
+SMARTDEV-1508 – Working on sync documentation and testing the checkout gap by implementing the updated code and generating test scenarios. – 3 hours
+
+Meetings – Attended the morning daily stand-up and development meetings. – 1 hour
+
+Development Support – Assisted Priyanka with implementing hierarchy ordering. – 1 hour
+
+Dev Connect – Attended the follow-up Dev Connect meeting at 6:30 PM. – 30 minutes
+
+Total Time: 7 hours 30 minutes
