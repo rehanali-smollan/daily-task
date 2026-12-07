@@ -35,3 +35,11 @@ Total Time: 7 hours 30 minutes
 Daily Work Log - 4 December 2026
 -> Sprint Retro Meeting and discussion-> 7 hour
 -> Checking SSL Issue -> 1 Hour
+
+
+Daily Work Log - 7 December 2026
+-> Daily Meeting - 0.5 hour
+-> Canon Leave management data not showing debug - > 1 hour
+-> Canon Leave Management Date Restriction Enhancement -> 4 hour
+-> Canon Leave Management show backend error Response -> 2 Hour
+-> Daily Internal Meeting ->0.5 hour
