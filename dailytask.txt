@@ -43,3 +43,9 @@ Daily Work Log - 7 December 2026
 -> Canon Leave Management Date Restriction Enhancement -> 4 hour
 -> Canon Leave Management show backend error Response -> 2 Hour
 -> Daily Internal Meeting ->0.5 hour
+
+Daily Work Log - 8 December 2026
+-> Daily Meeting - 0.5 hour
+-> Canon Leave management Setup support - > 5.30 hour
+-> Townhall -> 2 Hour
+
