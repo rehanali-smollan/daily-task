@@ -49,3 +49,9 @@ Daily Work Log - 8 December 2026
 -> Canon Leave management Setup support - > 5.30 hour
 -> Townhall -> 2 Hour
 
+Daily Work Log - 9 December 2026
+-> https://argilityrop.jira.com/browse/SMARTDEV-1753 -> 2.5H
+-> https://argilityrop.jira.com/browse/SMARTDEV-1617 -> 1H
+-> Canon Setup Support -> 4H
+
+
